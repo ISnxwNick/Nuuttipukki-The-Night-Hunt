@@ -1,3 +1,6 @@
+//Näppäimistön käsittely
+
+
 export const keys = {
     w: false,
     a: false,

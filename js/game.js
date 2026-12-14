@@ -1,3 +1,6 @@
+//Pelin tilan päivittäminen
+
+
 import { updateCamera } from "./camera.js";
 
 //muuttaa pelaajan sijaintia
@@ -18,7 +21,7 @@ export function update(deltaTime, gameData) {
         moveX += 1
     }
 
-    let length = Math.sqrt(moveX * moveX + moveY * moveY);
+    const length = Math.sqrt(moveX * moveX + moveY * moveY);
     if (length > 0) {
         moveX /= length;
         moveY /= length;

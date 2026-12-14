@@ -1,3 +1,6 @@
+//Pelaajan tiedot
+
+
 export const player = {
         type: "player",
         x: 640,

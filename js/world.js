@@ -1,7 +1,18 @@
+//Pelimaailma ja objektit
+
+
 export const world = {
     width: 3000,
     height: 2000
 };
+export const tileSize = 64;
+
+export const map = [
+    ["snow", "snow", "snow", "snow"],
+    ["snow", "path", "path", "snow"],
+    ["snow", "path", "snow", "snow"],
+    ["snow", "snow", "snow", "snow"]
+];
 
 export const objects = [
     { type: "tree", x: 600, y: 300, width: 60, height: 80 },

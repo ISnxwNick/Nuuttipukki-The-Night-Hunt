@@ -1,12 +1,24 @@
+//Grafiikan piirtäminen
+
+
 //piirtää pelaajan nykyiseen sijaintiin
 export function draw(gameData) {
     // Tausta – ei liiku kameran mukana
     gameData.ctx.fillStyle = "#172A38";
     gameData.ctx.fillRect(0, 0, gameData.canvas.width, gameData.canvas.height);
     
-    gameData.ctx.save();     // Tallennetaan nykyinen Canvas-tila
-    gameData.ctx.translate(-gameData.camera.x, -gameData.camera.y);    // Kamera siirtää koordinaatistoa
+    gameData.ctx.save();     // Tallennetaan nykyinen Canvas-tila(tallentaa nykyisen piirtotilan)
+    gameData.ctx.translate(-gameData.camera.x, -gameData.camera.y);    // siirtää koordinaatistoa kameran sijainnin mukaan
     
+    for (let row = 0; row < gameData.map.length; row++) {       //Kartan piirtäminen
+        for (let col = 0; col < gameData.map[row].length; col++) {
+            const image = gameData.images[gameData.map[row][col]];
+            const x = col * gameData.tileSize;
+            const y = row * gameData.tileSize;
+            
+        }
+    }
+
     // Luodaan uusi taulukko ja järjestetään objektit Y-koordinaatin mukaan.
     const sortedObjects = [...gameData.allObjects].sort((a, b) => a.y - b.y);
     
