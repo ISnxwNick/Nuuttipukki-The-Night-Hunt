@@ -2,16 +2,22 @@
 
 
 export const world = {
-    width: 3000,
-    height: 2000
+    width: 1024,
+    height: 768
 };
 export const tileSize = 64;
 
-export const map = [
-    ["snow", "snow", "snow", "snow"],
-    ["snow", "path", "path", "snow"],
-    ["snow", "path", "snow", "snow"],
-    ["snow", "snow", "snow", "snow"]
+export const map = Array.from({ length: 12 }, () =>
+    Array(16).fill("snow")
+);
+
+export const paths = [
+    {
+        start: { x: 200, y: 100 },
+        control: { x: 300, y: 200 },
+        end: { x: 250, y: 400 },
+        width: 48
+    }
 ];
 
 export const objects = [

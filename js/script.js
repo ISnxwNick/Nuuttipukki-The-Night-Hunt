@@ -4,7 +4,7 @@
 import { player } from "./player.js";
 import { keys } from "./input.js";
 import { camera } from "./camera.js";
-import { world, objects, map, tileSize } from "./world.js";
+import { world, objects, map, tileSize, paths } from "./world.js";
 import { draw } from "./render.js";
 import { update } from "./game.js";
 
@@ -31,7 +31,8 @@ const gameData = {
     keys,
     world,
     map,
-    tileSize
+    tileSize,
+    paths
 };
 
 images.tree.src = "assets/tree.png";
